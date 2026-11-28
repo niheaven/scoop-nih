@@ -1,5 +1,5 @@
 {
-    "version": "0.23.5",
+    "version": "0.23.6",
     "description": "A small, fast code editor written in Go, with a native GPU-drawn UI",
     "homepage": "https://usemayoi.com",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.5/mayoi-setup-0.23.5-amd64.exe#/dl.7z",
-            "hash": "28c5ffc0d5ded52cdb240fc636c7a392d632faf85052cf5a74a9c8d33120511f"
+            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.6/mayoi-setup-0.23.6-amd64.exe#/dl.7z",
+            "hash": "cfcb2889826b0e9a0cc140de380b8022f4ea74ec460ece43ba6b319c362e1edd"
         },
         "arm64": {
-            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.5/mayoi-setup-0.23.5-arm64.exe#/dl.7z",
-            "hash": "43af99bf18c442e34463900816fed84a90b39b600b83c20c5757e842dc9bead8"
+            "url": "https://github.com/sorrycc/Mayoi/releases/download/v0.23.6/mayoi-setup-0.23.6-arm64.exe#/dl.7z",
+            "hash": "e6b89abc443821c3eda593ba5f9fa199b61fef53002a2627de79741477733d1a"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse",
