@@ -1,13 +1,13 @@
 {
-    "version": "0.2.23",
+    "version": "0.2.24",
     "description": "A guided installer + local orchestration CLI for Happier.",
     "homepage": "https://happier.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/happier-dev/happier/releases/download/stack-v0.2.23/hstack-v0.2.23-windows-x64.tar.gz",
-            "hash": "22ef3ac83539512acce954a90c05f4adf54fac0a75dc01923d0c135375953ad4",
-            "extract_dir": "hstack-v0.2.23-windows-x64"
+            "url": "https://github.com/happier-dev/happier/releases/download/stack-v0.2.24/hstack-v0.2.24-windows-x64.tar.gz",
+            "hash": "56b95fc9dc8a9fff13bb1902f26b5f1f97d66f160be5bec5f35fa3326e197b52",
+            "extract_dir": "hstack-v0.2.24-windows-x64"
         }
     },
     "bin": "hstack.exe",
