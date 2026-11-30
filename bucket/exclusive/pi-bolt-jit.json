@@ -1,0 +1,34 @@
+{
+    "version": "1.4.0",
+    "description": "Pi coding agent, compiled ahead of time to native code",
+    "homepage": "https://pi-bolt.opensec.in",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v1.4.0/pi-bolt-win32-x64-jit.zip",
+            "hash": "60e7e25cc23f71da82503ab6825a7cb762485380a4cf5de9c290960711d2d852",
+            "extract_dir": "pi-bolt-win32-x64-jit"
+        }
+    },
+    "bin": [
+        "pi-bolt.exe",
+        [
+            "pi-bolt.exe",
+            "pi"
+        ]
+    ],
+    "checkver": {
+        "github": "https://github.com/opensec-git/Pi-Bolt",
+        "regex": "bolt-v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/opensec-git/Pi-Bolt/releases/download/bolt-v$version/pi-bolt-win32-x64-jit.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS"
+        }
+    }
+}
