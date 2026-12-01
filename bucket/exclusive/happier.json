@@ -1,12 +1,12 @@
 {
-    "version": "0.2.25",
+    "version": "0.2.26",
     "description": "An open-source, end-to-end encrypted, cross-device companion app and client for your AI coding agents.",
     "homepage": "https://happier.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v0.2.25/happier-ui-desktop-windows-x86_64-v0.2.25.exe#/dl.7z",
-            "hash": "7c4ec44307267fa546cf865bc87709e81423f36cda4958184a25a873c83db755",
+            "url": "https://github.com/happier-dev/happier/releases/download/ui-desktop-v0.2.26/happier-ui-desktop-windows-x86_64-v0.2.26.exe#/dl.7z",
+            "hash": "3d3bc59e9994eaa21f0be42ed8b4dc2b51f2d9080b3b2f259891f3d40cbb49f3",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Recurse"
         }
     },
