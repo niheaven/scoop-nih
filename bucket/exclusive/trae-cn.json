@@ -1,5 +1,5 @@
 {
-    "version": "3.4.25",
+    "version": "3.4.28",
     "description": "Integrated platform that supports the entire development lifecycle.",
     "homepage": "https://www.trae.cn/ide",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.108162/win32/TRAE_CN-Setup-x64.exe",
-            "hash": "8ed6479aacf3057d39ca90220d467788e7ddd058900b1f51068ea9d8b2c6025c",
+            "url": "https://lf-cdn.trae.com.cn/obj/trae-com-cn/pkg/app/releases/stable/2.3.110868/win32/TRAE_CN-Setup-x64.exe",
+            "hash": "fa97912ff4452f627b02f1492585151784f3ce9f1002994b1c707ca9b8259a0d",
             "extract_dir": "{code_GetDestDir}"
         }
     },
