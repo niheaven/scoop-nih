@@ -1,12 +1,12 @@
 {
-    "version": "0.8.10",
+    "version": "0.8.11",
     "description": "Visual skill manager for AI agents",
     "homepage": "https://skillsgate.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/skillsgate/skillsgate/releases/download/desktop-v0.8.10/SkillsGate-Setup-0.8.10.exe#/dl.7z",
-            "hash": "sha512:846fbc174357f01dbca01ac79181ddde41f348efb03afbf4445276361a52675bcd9f04206a7279a5d1e6b0d421307b1c7708dcce6200b6917c15ac9012417fd0",
+            "url": "https://github.com/skillsgate/skillsgate/releases/download/desktop-v0.8.11/SkillsGate-Setup-0.8.11.exe#/dl.7z",
+            "hash": "sha512:ddf2dd9a8f61d0d872b4892b8b05698145cd862270409429a1f139d03d01c2f7ee6fa44a698dec1665523d667e33d24b8dd0a6952e5a4618ca78e77bcfcb0947",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\", \"$dir\\Uninst*\" -Recurse"
