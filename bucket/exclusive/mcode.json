@@ -1,12 +1,12 @@
 {
-    "version": "0.2.21",
+    "version": "0.2.26",
     "description": "A free, open-source desktop client for Claude Code / Codex / coding agents.",
     "homepage": "https://github.com/huangbh2020/mcode",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/huangbh2020/mcode/releases/download/v0.2.21/Mcode-0.2.21-x64.exe#/dl.7z",
-            "hash": "sha512:53c1fcd6c68a2cc04dfc4c59e8eb989bc5be6b9bed9a388197c2fd8400ec6661ef9d4793fd9408ae59f733cbc75d5260f83ff3275a4a7d53c8d843359fdd11d5",
+            "url": "https://github.com/huangbh2020/mcode/releases/download/v0.2.26/Mcode-0.2.26-x64.exe#/dl.7z",
+            "hash": "sha512:5f54a160e0f00b99355e58c62f80dc7485970a2cfed9ae4fd506b5b2762c2833e5a3e60d2d4c16e82f7823c8949b0dee90565b3d6cabdb47f5e7558749c0b22f",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
