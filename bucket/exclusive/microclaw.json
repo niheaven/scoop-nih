@@ -1,12 +1,12 @@
 {
-    "version": "1.7.1",
+    "version": "1.8.2",
     "description": "Agentic AI assistant for modern chat surfaces, built in Rust.",
     "homepage": "https://microclaw.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microclaw/microclaw/releases/download/v1.7.1/microclaw-1.7.1-x86_64-windows-msvc.zip",
-            "hash": "39fea26af5e42665095d049d9cbfd2e8233cdae3d2bb8aa93f59deb8aacc1f0d"
+            "url": "https://github.com/microclaw/microclaw/releases/download/v1.8.2/microclaw-1.8.2-x86_64-windows-msvc.zip",
+            "hash": "fce488b8d5dbc4495dd834327d5fd58bba50194c9e2e1fd3d56c5a0833fd901d"
         }
     },
     "bin": "microclaw.exe",
