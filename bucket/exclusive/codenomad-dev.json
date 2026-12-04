@@ -1,12 +1,12 @@
 {
-    "version": "1.2.1-dev-20261202-e978936a",
+    "version": "1.3.0-dev-20261203-1d329682",
     "description": "The command center that puts AI coding on steroids.",
     "homepage": "https://github.com/NeuralNomadsAI/CodeNomad",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.2.1-dev-20261202-e978936a/CodeNomad-Tauri-windows-x64-1.2.1-dev-20261202-e978936a.exe",
-            "hash": "b10eabc1ae6207de3b75f7b3324bf3294c45312510a4bbd41a9294622222c1d3",
+            "url": "https://github.com/NeuralNomadsAI/CodeNomad/releases/download/v1.3.0-dev-20261203-1d329682/CodeNomad-Tauri-windows-x64-1.3.0-dev-20261203-1d329682.exe",
+            "hash": "0583894494cdff7a2947c2b5ff589bddcc12358df6c5bd2327be284fce7f9c6d",
             "pre_install": [
                 "Get-Item \"$dir\\nsis\\CodeNomad_*_x64-setup.exe\" | Expand-7zipArchive -DestinationPath \"$dir\"",
                 "Remove-Item \"$dir\\nsis\", \"$dir\\`$*\", \"$dir\\uninst*\" -Recurse"
