@@ -1,16 +1,16 @@
 {
     "homepage": "https://rustup.rs",
-    "version": "1.30.0",
+    "version": "1",
     "license": "MIT|Apache-2.0",
     "description": "Manage multiple rust installations with ease",
     "architecture": {
         "64bit": {
             "url": "https://static.rust-lang.org/rustup/dist/x86_64-pc-windows-gnu/rustup-init.exe",
-            "hash": "03dbaae1d33a4d220bd0d202e5092955dae859c119074192ca513f8c4713fff7"
+            "hash": "f6289656ce42e1099f3cbc6f10ef6321dfde54773faf599dd36fd3b1f07d9103"
         },
         "32bit": {
             "url": "https://static.rust-lang.org/rustup/dist/i686-pc-windows-gnu/rustup-init.exe",
-            "hash": "cb45b4880df5ddb57334e660fa045bb7ab71646e4399d4ec8667943b7dbf8aaa"
+            "hash": "6392ca73bf686a868f0567565cc144f742eb3e9e297dbf8a16402ea5ca2b229a"
         }
     },
     "persist": [
