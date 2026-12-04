@@ -1,5 +1,5 @@
 {
-    "version": "2.3.6",
+    "version": "2.3.7",
     "description": "Your Chief Agent Operator, organizing your agents into 7x24 operations by hiring, scheduling, and reporting on your entire AI team.",
     "homepage": "https://lobehub.com",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.6/LobeHub-2.3.6-setup.exe#/dl.7z",
-            "hash": "sha512:d73e42b0f5378ff5c98f81a5aa136796b3d326e31b79ba3d2981de405d8da3aa84990db17a0cc0816f622d47a7d66d8137b92c7d608e20c9f75b8801a4a78ef7",
+            "url": "https://github.com/lobehub/lobehub/releases/download/v2.3.7/LobeHub-2.3.7-setup.exe#/dl.7z",
+            "hash": "sha512:3d1c53a0645ed413fdaae7fd83b03f9c4af061d1e05d521539388b2bfe4de16fc618e2ebf5635d8396dd3784395a50491bdb925e353a34f3bac95e137a7ef4ca",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\*.nsi\" -Recurse"
