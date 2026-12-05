@@ -1,5 +1,5 @@
 {
-    "version": "0.3.2",
+    "version": "0.3.3",
     "description": "A CLI tool for converting various file formats to Markdown",
     "homepage": "https://conv.mqlang.org",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-conv/releases/download/v0.3.2/mq-conv-x86_64-pc-windows-msvc.exe#/mq-conv.exe",
-            "hash": "4fb88b9821a0dba865c4cdb60230652bf4d76be290e7612f1a0486afb843182a"
+            "url": "https://github.com/harehare/mq-conv/releases/download/v0.3.3/mq-conv-x86_64-pc-windows-msvc.exe#/mq-conv.exe",
+            "hash": "2690a86731aa17b2e0606cd77be52b929958f3b2d18c06f375dfbd36aa87c5ce"
         }
     },
     "bin": "mq-conv.exe",
