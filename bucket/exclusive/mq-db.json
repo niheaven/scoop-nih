@@ -1,5 +1,5 @@
 {
-    "version": "0.4.1",
+    "version": "0.4.2",
     "description": "Markdown-specialized embedded database with interval-indexed block storage and hierarchical query support",
     "homepage": "https://db.mqlang.org",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-db/releases/download/v0.4.1/mq-db-x86_64-pc-windows-msvc.exe#/mq-db.exe",
-            "hash": "05ff61364ebc502a3eab79085f14201af0378c12e1e3c776add8f42f56bc3822"
+            "url": "https://github.com/harehare/mq-db/releases/download/v0.4.2/mq-db-x86_64-pc-windows-msvc.exe#/mq-db.exe",
+            "hash": "e033cafc231888d60c337c931fb6fc62c83557a626a06532fafee0a59e459c38"
         }
     },
     "bin": "mq-db.exe",
