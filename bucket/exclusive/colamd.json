@@ -1,12 +1,12 @@
 {
-    "version": "2.8.2",
+    "version": "2.8.3",
     "description": "The Agent Native Markdown Editor",
     "homepage": "http://colamd.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/marswaveai/ColaMD/releases/download/v2.8.2/ColaMD-Setup-2.8.2.exe#/dl.7z",
-            "hash": "sha512:0cfd3e111980f5194d53748c756c0b82f84c9aafc0f2724ef8658f64f50a2711ec4df7e2e2ef4720f1b7f275034e4f72413046c1103af582eb4793ce3ee41e73",
+            "url": "https://github.com/marswaveai/ColaMD/releases/download/v2.8.3/ColaMD-Setup-2.8.3.exe#/dl.7z",
+            "hash": "sha512:20afaaed6524b839414fd6af8fda7c346a48173602ecc26617c897278b5df1dcf8db4adb84a3d5bae371c91d6695056097d37836c668a3c2478edd94f58abc4e",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
