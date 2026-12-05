@@ -1,5 +1,5 @@
 {
-    "version": "0.10.2",
+    "version": "0.11.1",
     "description": "Standalone test runner for mq",
     "homepage": "https://github.com/harehare/mq/blob/main/crates/mq-test",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-test-x86_64-pc-windows-msvc.exe#/mq-test.exe",
-            "hash": "3172902b3187c96de685ee3fe86c72dd66915b3cb4a9020da602bd29d9f120b0"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-test-x86_64-pc-windows-msvc.exe#/mq-test.exe",
+            "hash": "f6d271dea4ecb7bc8297ee53b08e5768f514426ee8937de82f3edc549233f89f"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-test-aarch64-pc-windows-msvc.exe#/mq-test.exe",
-            "hash": "9938f5ab2dea0183c79497e300d9960d7e4a2206e2a26437e7d036897a145163"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-test-aarch64-pc-windows-msvc.exe#/mq-test.exe",
+            "hash": "17452e1a3312f39c623f2760ab4636925dc9127c98650e703750eedee2a62ae5"
         }
     },
     "bin": "mq-test.exe",
