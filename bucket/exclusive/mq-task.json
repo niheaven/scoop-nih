@@ -1,5 +1,5 @@
 {
-    "version": "0.2.6",
+    "version": "0.2.7",
     "description": "Task runner using mq for Markdown-based task definitions",
     "homepage": "https://task.mqlang.org",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-task/releases/download/v0.2.6/mq-task-x86_64-pc-windows-msvc.exe#/mq-task.exe",
-            "hash": "4bee876f70bac78e89c282d98b2ca9db00846ff502022efe9e20bfb72c03f769"
+            "url": "https://github.com/harehare/mq-task/releases/download/v0.2.7/mq-task-x86_64-pc-windows-msvc.exe#/mq-task.exe",
+            "hash": "813ee25703edb6a07991715f503bfcc411abef400b6c1d59a5bd8716fcc1dec9"
         }
     },
     "bin": "mq-task.exe",
