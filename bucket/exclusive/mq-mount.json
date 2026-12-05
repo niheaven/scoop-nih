@@ -1,5 +1,5 @@
 {
-    "version": "0.2.2",
+    "version": "0.2.3",
     "description": "Mounts Markdown files as a virtual filesystem",
     "homepage": "https://mount.mqlang.org",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-mount/releases/download/v0.2.2/mq-mount-x86_64-pc-windows-msvc.exe#/mq-mount.exe",
-            "hash": "cea7f0357e4f02bfdb29e80205dbbeac29cfae898b46e526bb558d902ef55995"
+            "url": "https://github.com/harehare/mq-mount/releases/download/v0.2.3/mq-mount-x86_64-pc-windows-msvc.exe#/mq-mount.exe",
+            "hash": "af009b77ba1e7e633d196005e3ee5190910e65f65573c074b49510fb6f14565b"
         }
     },
     "bin": "mq-mount.exe",
