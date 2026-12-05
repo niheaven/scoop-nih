@@ -1,5 +1,5 @@
 {
-    "version": "0.10.2",
+    "version": "0.11.1",
     "description": "A syntax and semantic checker for mq files",
     "homepage": "https://github.com/harehare/mq/tree/main/crates/mq-check",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-check-x86_64-pc-windows-msvc.exe#/mq-check.exe",
-            "hash": "b040c60e7c173d7b90243359dc8e3f4517a98958c6941329244142395a5debfe"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-check-x86_64-pc-windows-msvc.exe#/mq-check.exe",
+            "hash": "18aa5977cf358754cd505546cac6a595e9498b71897c6cfca27239f239b73b42"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-check-aarch64-pc-windows-msvc.exe#/mq-check.exe",
-            "hash": "8cb148a9102ae7170a0d88c19868172fd8ff91edf24d5a88a000e7ab7c5363c0"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-check-aarch64-pc-windows-msvc.exe#/mq-check.exe",
+            "hash": "658b2817c23326a14c7a23a37a2589b5c271752f3e17bf8fc5022637c3c74ca1"
         }
     },
     "bin": "mq-check.exe",
