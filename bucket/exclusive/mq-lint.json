@@ -1,5 +1,5 @@
 {
-    "version": "0.10.2",
+    "version": "0.11.1",
     "description": "Static analysis linter for mq files (correctness, style, complexity, selector, and module rules)",
     "homepage": "https://github.com/harehare/mq/blob/main/crates/mq-lint",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-lint-x86_64-pc-windows-msvc.exe#/mq-lint.exe",
-            "hash": "c50a659e3a35c1d74c7e96c40093457ad4f3e6d4a9b900a38b3cffb0ef07a280"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lint-x86_64-pc-windows-msvc.exe#/mq-lint.exe",
+            "hash": "24e505ecba55b3edaaa92a34502bdc689c1f3ab670edf6bbc90e3294da5e8e37"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.10.2/mq-lint-aarch64-pc-windows-msvc.exe#/mq-lint.exe",
-            "hash": "fa96476efb91ab75e694b09fac66d364140142561a45844f5f2ca05f0f9664f2"
+            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lint-aarch64-pc-windows-msvc.exe#/mq-lint.exe",
+            "hash": "c615550231d982bf62e4c102f29d6b5559a308e095d2afc5e81388fe26db2415"
         }
     },
     "bin": "mq-lint.exe",
