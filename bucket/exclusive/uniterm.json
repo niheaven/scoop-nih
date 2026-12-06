@@ -1,12 +1,12 @@
 {
-    "version": "2.0.1",
+    "version": "2.1.0",
     "description": "A modern cross-platform terminal emulator with a built-in autonomous AI Agent",
     "homepage": "https://uniterm.net",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ys-ll/uniterm/releases/download/v2.0.1/uniterm-windows-amd64-portable-v2.0.1.zip",
-            "hash": "b5f1724b7b4b8d3269644e6c2d9dd2ae4765e0e4dd509c2620a2c0af515b9360"
+            "url": "https://github.com/ys-ll/uniterm/releases/download/v2.1.0/uniterm-windows-amd64-portable-v2.1.0.zip",
+            "hash": "40569e13985e6e5f72cb7b3b0876435522dca263791976985078ef02dd031211"
         }
     },
     "shortcuts": [
