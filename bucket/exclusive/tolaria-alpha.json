@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.5.19",
+    "version": "2026.12.6.3",
     "description": "Desktop app to manage markdown knowledge bases",
     "homepage": "https://tolaria.md",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/refactoringhq/tolaria/releases/download/alpha-v2026.12.5-alpha.0019/Tolaria_2026.12.5-alpha.19_x64-setup.exe#/dl.7z",
-            "hash": "57c0d3d264a2d2e5c40f84c133a4db9c2132871926e1e1bf0a6a23c47cddfb28",
+            "url": "https://github.com/refactoringhq/tolaria/releases/download/alpha-v2026.12.6-alpha.0003/Tolaria_2026.12.6-alpha.3_x64-setup.exe#/dl.7z",
+            "hash": "46294f94f02bc45bea7e703f28c29ca168d4bf3de4e84ab134a43649475640b4",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\", \"$dir\\uninstall.exe\" -Recurse"
         }
     },
