@@ -1,0 +1,37 @@
+{
+    "version": "0.3.4",
+    "description": "Lightweight macOS-inspired floating dock and taskbar replacement for Windows 10 and 11",
+    "homepage": "https://github.com/alztrk/opentaskbar",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/alztrk/opentaskbar/releases/download/v0.3.4/OpenTaskbar-v0.3.4-win-x64.zip",
+            "hash": "d5f3781adfd1dd1bfb04ebc662ed6fd325d25699ce3ae884e38ec73f713d79bb"
+        },
+        "32bit": {
+            "url": "https://github.com/alztrk/opentaskbar/releases/download/v0.3.4/OpenTaskbar-v0.3.4-win-x86.zip",
+            "hash": "17fbfac761015569500989201a8eda09c790b86c971ff7947d110c11bef2d754"
+        }
+    },
+    "bin": "OpenTaskbar.exe",
+    "shortcuts": [
+        [
+            "OpenTaskbar.exe",
+            "OpenTaskbar"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/alztrk/opentaskbar/releases/download/v$version/OpenTaskbar-v$version-win-x64.zip"
+            },
+            "32bit": {
+                "url": "https://github.com/alztrk/opentaskbar/releases/download/v$version/OpenTaskbar-v$version-win-x86.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
