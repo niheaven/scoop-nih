@@ -1,12 +1,12 @@
 {
-    "version": "1.2.801",
+    "version": "1.2.9",
     "description": "A personal AI agent & local memory hub for all AI agents",
     "homepage": "https://memmy.bot",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MemTensor/memmy-agent/releases/download/v1.2.801/Memmy-1.2.801-win32-x64-intl-signed.exe#/dl.7z",
-            "hash": "44b78ff65b0276abf82edf872ae44848f92906307547cdc998fa085efc9f4828",
+            "url": "https://github.com/MemTensor/memmy-agent/releases/download/v1.2.9/Memmy-1.2.9-win32-x64-intl-signed.exe#/dl.7z",
+            "hash": "92295703529af732486daa6bbb403a374c4c0c474ad54ff5bd2c5043319e2ed3",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
