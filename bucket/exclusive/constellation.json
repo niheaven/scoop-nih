@@ -1,10 +1,10 @@
 {
-    "version": "3.4.0",
+    "version": "3.5.0",
     "description": "A graph-focused data visualisation and interactive analysis application.",
     "homepage": "https://www.constellation-app.com",
     "license": "Apache-2.0",
-    "url": "https://github.com/constellation-app/constellation/releases/download/v3.4.0/constellation-win-v3.4.0.zip",
-    "hash": "af51d2142cebb0ff89cd91a909375cc16ba059d710a7245d0423a22b60ea3352",
+    "url": "https://github.com/constellation-app/constellation/releases/download/v3.5.0/constellation-win-v3.5.0.zip",
+    "hash": "c2ec56018fc6415404117480c6f931f41d8b21112c1335d246108c4be89c0c4e",
     "extract_dir": "constellation",
     "architecture": {
         "64bit": {
