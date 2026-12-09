@@ -1,7 +1,7 @@
 {
     "version": "1.8.1",
     "description": "Make your app faster without rewriting it",
-    "homepage": "https://fast-anything.com",
+    "homepage": "https://github.com/EL4CTEO/fast-anything",
     "license": "MIT",
     "suggest": {
         "Rust Toolchain": "rustup"
@@ -14,9 +14,7 @@
         }
     },
     "bin": "fast-anything.exe",
-    "checkver": {
-        "github": "https://github.com/EL4CTEO/fast-anything"
-    },
+    "checkver": "github",
     "autoupdate": {
         "architecture": {
             "64bit": {
