@@ -1,13 +1,13 @@
 {
-    "version": "1.0.13",
+    "version": "1.0.14",
     "description": "The SSH client built to be an AI ops copilot",
     "homepage": "https://github.com/shihuili1218/rssh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/shihuili1218/rssh/releases/download/v1.0.13/rssh-1.0.13-windows-x86_64-portable.zip",
-            "hash": "a59986ee042e9894280aab35a84c09ee9bcf5d1a6c5cd8b497e888edbc381694",
-            "extract_dir": "rssh-1.0.13-windows-x86_64-portable"
+            "url": "https://github.com/shihuili1218/rssh/releases/download/v1.0.14/rssh-1.0.14-windows-x86_64-portable.zip",
+            "hash": "849cca10c9bfa118c220c6a00675f208a5e55fe1df0665e35354a82aef1039c6",
+            "extract_dir": "rssh-1.0.14-windows-x86_64-portable"
         }
     },
     "bin": [
