@@ -1,5 +1,5 @@
 {
-    "version": "1.4.0",
+    "version": "1.4.2",
     "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server",
     "homepage": "https://github.com/QwinkleTee/fastsh",
     "license": "MIT",
