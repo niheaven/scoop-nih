@@ -1,16 +1,16 @@
 {
-    "version": "0.0.0-dev-555",
+    "version": "0.0.0-dev-559",
     "description": "OpenCode Desktop, rewritten from scratch in Rust on Rune.",
     "homepage": "https://opencode.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-555/OpenCode-Rune-0.0.0-dev-555-windows-x64.zip",
-            "hash": "12745826d983b663feb6466775bd8ca9df729d0aae0bdc43658ff1af6a99afbc"
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-559/OpenCode-Rune-0.0.0-dev-559-windows-x64.zip",
+            "hash": "55e2caa9bc08bed274837901a9430603f2dfdb9a66b44823320479f8b4ae0c5c"
         },
         "arm64": {
-            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-555/OpenCode-Rune-0.0.0-dev-555-windows-arm64.zip",
-            "hash": "5885c7e5ff86e19d73ed9a7f398bcabdd86d19c4692ee274bdef0b6d9797ed60"
+            "url": "https://github.com/anomalyco/opencode-rune/releases/download/v0.0.0-dev-559/OpenCode-Rune-0.0.0-dev-559-windows-arm64.zip",
+            "hash": "c4724fc79b957dbb003b5d0cd0a29525cdb0f60a5e28d121a92adf9e7107e528"
         }
     },
     "shortcuts": [
