@@ -1,5 +1,5 @@
 {
-    "version": "0.9.8",
+    "version": "0.9.9",
     "description": "Review, prioritize, understand, and secure agent-generated changes",
     "homepage": "https://www.coderabbit.ai",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://cli.coderabbit.ai/releases/0.9.8/coderabbit-windows-x64.zip",
-            "hash": "0267623496d3f62e0a7691abfc76610188dc7a939bd922d445ec2446242ae6e5"
+            "url": "https://cli.coderabbit.ai/releases/0.9.9/coderabbit-windows-x64.zip",
+            "hash": "a4382d93291c6c78a424c14d2d8982c74773c1ad354928fa98ef13da2a050dcf"
         }
     },
     "bin": "coderabbit.exe",
