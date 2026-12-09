@@ -1,20 +1,20 @@
 {
-    "version": "2.35.0",
+    "version": "2.36.0",
     "description": "Smart tmux session manager",
     "homepage": "https://github.com/joshmedeski/sesh",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.35.0/sesh_Windows_x86_64.zip",
-            "hash": "3fcda118574f78113549a9695a4ffe02a55f31d9a64dde07cd9406c1a3eaa410"
+            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.36.0/sesh_Windows_x86_64.zip",
+            "hash": "8628894bda8f9d7755a0fc5ffa6c4e6e9d88f249ecc2695a62810eb433481f2c"
         },
         "32bit": {
-            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.35.0/sesh_Windows_i386.zip",
-            "hash": "9c50753593731a4e57dbdb75f5eff0714527a3e5fb5aea46a2e6173add745618"
+            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.36.0/sesh_Windows_i386.zip",
+            "hash": "62f178e18245df3cfa185b7f36061a29268f079747e7b7914274cc0bbd806217"
         },
         "arm64": {
-            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.35.0/sesh_Windows_arm64.zip",
-            "hash": "40dbc5f2103cf2f62ef7daf574cbbb5c7d36c35222556f4962cb9003add32780"
+            "url": "https://github.com/joshmedeski/sesh/releases/download/v2.36.0/sesh_Windows_arm64.zip",
+            "hash": "157dd1cd4b90865c389cbdbfca9c6aaecb775dda1dc4ebc94933d3c51b847d32"
         }
     },
     "bin": "sesh.exe",
