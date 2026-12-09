@@ -1,12 +1,12 @@
 {
-    "version": "2.0.14",
+    "version": "2.0.17",
     "description": "The open standard for modern, AI-ready data transformation",
     "homepage": "https://www.getdbt.com",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.14-x86_64-pc-windows-msvc.zip",
-            "hash": "2f96a0b6a36781649c1a052261f64d66773a1997096d79af20b13980f0f2e90a"
+            "url": "https://public.cdn.getdbt.com/fs/cli/fs-v2.0.17-x86_64-pc-windows-msvc.zip",
+            "hash": "bf1ca38b7180eb21692925c473853f95d6cc9278b29ed0fe4056c311290b251b"
         }
     },
     "bin": [
