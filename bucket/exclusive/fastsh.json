@@ -1,0 +1,30 @@
+{
+    "version": "1.4.0",
+    "description": "Fast native Windows 10/11 command runner, smart web distiller, and MCP server",
+    "homepage": "https://github.com/QwinkleTee/fastsh",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.4.0/fastsh-windows-x86_64.exe#/fastsh.exe",
+            "hash": "fa9edce7f6946e05301cb5daba04a4f16d31af7731a56f40cb0cf60e3a2b52ac"
+        }
+    },
+    "bin": "fastsh.exe",
+    "shortcuts": [
+        [
+            "fastsh.exe",
+            "fastsh"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/QwinkleTee/fastsh/releases/download/v1.4.0/fastsh-windows-x86_64.exe#/fastsh.exe"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
