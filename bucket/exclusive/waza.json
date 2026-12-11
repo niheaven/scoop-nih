@@ -1,5 +1,5 @@
 {
-    "version": "0.42.4",
+    "version": "0.42.5",
     "description": "CLI / Framework for Agent Skills",
     "homepage": "https://microsoft.github.io/waza",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/microsoft/waza/releases/download/v0.42.4/waza-windows-amd64.exe#/waza.exe",
-            "hash": "21b78a12358f0a6954d4be41a5f7bba4be99d5a73b2e1a4c4baf4749c5056290"
+            "url": "https://github.com/microsoft/waza/releases/download/v0.42.5/waza-windows-amd64.exe#/waza.exe",
+            "hash": "612c6894cf542447a414fb4585ee6c3565168d6cc96ea077954868ff5f08934a"
         },
         "arm64": {
-            "url": "https://github.com/microsoft/waza/releases/download/v0.42.4/waza-windows-arm64.exe#/waza.exe",
-            "hash": "ad7e33ead5a3ad1c4dab8aef88c5aedf8bb2e4ab80a2288807ab47527c305e1f"
+            "url": "https://github.com/microsoft/waza/releases/download/v0.42.5/waza-windows-arm64.exe#/waza.exe",
+            "hash": "8ad2917471a3b83ea9fbf9870b3b4e4e3075620de4d3038f311312acfe74804a"
         }
     },
     "bin": "waza.exe",
