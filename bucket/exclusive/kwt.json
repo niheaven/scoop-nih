@@ -1,16 +1,16 @@
 {
-    "version": "0.11.0",
+    "version": "0.11.1",
     "description": "A Git worktree manager for people and coding agents",
     "homepage": "https://kwt.sh",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/kenn-io/kwt/releases/download/v0.11.0/kwt_0.11.0_windows_amd64.zip",
-            "hash": "28fcfcdcfed0bb43675d272ea2151198295fa184887dccd9b9405a04bb301c0e"
+            "url": "https://github.com/kenn-io/kwt/releases/download/v0.11.1/kwt_0.11.1_windows_amd64.zip",
+            "hash": "c22505512cff42baec9ec1cedd31ccedb4501483a2281c4cff7165f646096358"
         },
         "arm64": {
-            "url": "https://github.com/kenn-io/kwt/releases/download/v0.11.0/kwt_0.11.0_windows_arm64.zip",
-            "hash": "d7a9bc57e37e498fc4479084f8d4a30f1625ef7a87bf2864ea205cc07f39162a"
+            "url": "https://github.com/kenn-io/kwt/releases/download/v0.11.1/kwt_0.11.1_windows_arm64.zip",
+            "hash": "763e86d929b24e0314bfe43f2c207826830c3af5f45b9557e03b622a0fd4dbc5"
         }
     },
     "bin": "kwt.exe",
