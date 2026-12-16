@@ -1,5 +1,5 @@
 {
-    "version": "2.6.2-26121502",
+    "version": "2.7.0-26121601",
     "description": "All-in-One AI Productivity Platform",
     "homepage": "https://qwenwork.cn",
     "license": {
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://assets.qwenwork.cn/cicd/qwenworkcn/builds/261215/rel/3d3df15158a4a3d0d43064f20f621e20/qwenworkcn_2.6.2-26121502_x64-update-package.7z",
-            "hash": "09b35103a6ec1a07d2d6da3f006c4686a541d7b3dc32ec9b73c39e1bbac3f575",
+            "url": "https://assets.qwenwork.cn/cicd/qwenworkcn/builds/261216/rel/6277d1f6f234920bb4c1cc5eecbe19d2/qwenworkcn_2.7.0-26121601_x64-update-package.7z",
+            "hash": "71d114468c6f16575e43353e5c99e170c50837fde8dcda83bae766aec77a7448",
             "extract_dir": "app"
         }
     },
