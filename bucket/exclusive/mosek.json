@@ -1,5 +1,5 @@
 {
-    "version": "11.2.11",
+    "version": "11.2.12",
     "description": "The answer for all your LPs, QPs, SOCPs, SDPs, and MIPs",
     "homepage": "https://www.mosek.com",
     "license": {
@@ -9,8 +9,8 @@
     "note": "MOSEK needs a license file to run. Please place your license file at $dir\\license\\mosek.lic",
     "architecture": {
         "64bit": {
-            "url": "https://download.mosek.com/stable/11.2.11/mosektoolswin64x86.zip",
-            "hash": "4a83ad43e840d51145e82035f3a00cda820066e87c4db19b38d12dfd582615e9",
+            "url": "https://download.mosek.com/stable/11.2.12/mosektoolswin64x86.zip",
+            "hash": "8380d95fdc041662378e89ea17c242e016adfce6546074ea571c8a35aa592639",
             "extract_dir": "mosek\\11.2"
         }
     },
