@@ -1,12 +1,12 @@
 {
-    "version": "1.4.0",
+    "version": "1.5.0",
     "description": "All-in-One Desktop Agent Skills Utility",
     "homepage": "https://www.luochang.ink/skill-zoo",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/luochang212/skill-zoo/releases/download/v1.4.0/Skill-Zoo-v1.4.0-Windows-Portable.zip",
-            "hash": "9c6ab9ee1286fb512cba35db525b18ac8d5433c08f2827889be9511334485071",
+            "url": "https://github.com/luochang212/skill-zoo/releases/download/v1.5.0/Skill-Zoo-v1.5.0-Windows-Portable.zip",
+            "hash": "c3fd881cfc39a4c566fa2279775cf204a5260902bdfbdec7f0a130a7d825af95",
             "extract_dir": "skill-zoo-portable"
         }
     },
