@@ -1,11 +1,11 @@
 {
-    "version": "0.14.953",
+    "version": "0.14.977",
     "description": "AI office suite with built-in AI agents",
     "homepage": "https://genoffice.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://cdn1.genspark.ai/user-upload-image/client/genoffice/GenOfficeSetup-v0.14.953.exe#/dl.7z",
+            "url": "https://cdn1.genspark.ai/user-upload-image/client/genoffice/GenOfficeSetup-v0.14.977.exe#/dl.7z",
             "hash": "sha512:c922128ac476149beb6b8cf8f2d779203207fee3e822583303b2ba9bd333aca9056d42950114a79d7fdbeba791a03cb67fc5f135c12b6ab70c03b04a4e3d3f78",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
