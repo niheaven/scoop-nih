@@ -1,12 +1,12 @@
 {
-    "version": "2.4.2",
+    "version": "2.4.3",
     "description": "A control plane with a durable state kernel for long-horizon agents and teams.",
     "homepage": "https://loopx-project.github.io/loopx/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/loopx-project/loopx/releases/download/v2.4.2/LoopX_2.4.2_x64-setup.exe#/dl.7z",
-            "hash": "e7b637a23717ade87b38026932068cdc209be6249343a2481b9686df31c62216",
+            "url": "https://github.com/loopx-project/loopx/releases/download/v2.4.3/LoopX_2.4.3_x64-setup.exe#/dl.7z",
+            "hash": "eafeb5e77022cfaa8d378357340fa80661cfdfa896e8ce78fd1c05d361c5a6a9",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninstall.exe\" -Recurse"
         }
     },
