@@ -1,12 +1,12 @@
 {
-    "version": "4.2.8",
+    "version": "4.2.9",
     "description": "Cross-platform desktop client for FTP, FTPS, SFTP, WebDAV, S3-compatible storage, GitHub, and Cloud providers",
     "homepage": "https://www.aeroftp.app",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/axpdev-lab/aeroftp/releases/download/v4.2.8/AeroFTP_4.2.8_x64-setup.exe#/dl.7z",
-            "hash": "959cf2ada0022d8e1d8f63416d0a7fd2b66ab503a928d1b3a1668ea9d5229544",
+            "url": "https://github.com/axpdev-lab/aeroftp/releases/download/v4.2.9/AeroFTP_4.2.9_x64-setup.exe#/dl.7z",
+            "hash": "393595584f26f091191025937957e7f8d9abdd533b0122d1d9ae0e8bb728a588",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Recurse"
         }
     },
