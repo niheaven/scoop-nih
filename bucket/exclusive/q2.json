@@ -1,16 +1,16 @@
 {
-    "version": "2.0.53",
+    "version": "2.0.54",
     "description": "Rust implementation of the next version of Quarto.",
     "homepage": "https://quarto-dev.github.io/q2/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/quarto-dev/q2/releases/download/v2.0.53/q2-2.0.53-windows_amd64.zip",
-            "hash": "fb76ee2e0b1c51197e8deb3a2b51dbd363f9beef5698ec01042691965bf30855"
+            "url": "https://github.com/quarto-dev/q2/releases/download/v2.0.54/q2-2.0.54-windows_amd64.zip",
+            "hash": "37dbf3d23fb8ef2225a0c4b8aff36eb08543c4bb7cd54bb04412a8e940ea9559"
         },
         "arm64": {
-            "url": "https://github.com/quarto-dev/q2/releases/download/v2.0.53/q2-2.0.53-windows_arm64.zip",
-            "hash": "37cc39cf61a7dc9466c938e1427c2bdae063d7eb18a0a2b79e7c96d9cafa0b82"
+            "url": "https://github.com/quarto-dev/q2/releases/download/v2.0.54/q2-2.0.54-windows_arm64.zip",
+            "hash": "1a9cbcae9db0d38d343e23871ef83277c3a20012b7c957f5c6c9fa8e9d4961f2"
         }
     },
     "bin": "q2.exe",
