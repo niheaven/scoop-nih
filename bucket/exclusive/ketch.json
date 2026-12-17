@@ -1,0 +1,33 @@
+{
+    "version": "0.22.1",
+    "description": "Fast, stateless CLI for web search and scrape",
+    "homepage": "https://ketch.run",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.1/ketch_0.22.1_windows_x86_64.zip",
+            "hash": "bc68d51506887bcfebd0bf063e48d3afd578804d3f3066b0c42a1ccb3ced8d2b"
+        },
+        "arm64": {
+            "url": "https://github.com/1broseidon/ketch/releases/download/v0.22.1/ketch_0.22.1_windows_arm64.zip",
+            "hash": "5f4bc1cc03697ec0a2a21039319ead2cc082a238ad872d46add9b51ffc0dfe10"
+        }
+    },
+    "bin": "ketch.exe",
+    "checkver": {
+        "github": "https://github.com/1broseidon/ketch"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/1broseidon/ketch/releases/download/v$version/ketch_$version_windows_x86_64.zip"
+            },
+            "arm64": {
+                "url": "https://github.com/1broseidon/ketch/releases/download/v$version/ketch_$version_windows_arm64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/checksums.txt"
+        }
+    }
+}
