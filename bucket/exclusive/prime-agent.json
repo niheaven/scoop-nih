@@ -1,13 +1,13 @@
 {
-    "version": "0.10.8",
+    "version": "0.10.10",
     "description": "A self-improving RLM agent for coding workflows and long-running autonomous tasks.",
     "homepage": "https://www.primeintellect.ai/blog/prime-agent",
     "license": "MIT",
     "depends": "uv",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.8/prime-agent-0.10.8-win32-x64.tar.gz",
-            "hash": "5a68ffc79752d1a4dc746487dc50812174b5d0beab314aaa673f5bff3b836c41"
+            "url": "https://github.com/PrimeIntellect-ai/prime-agent/releases/download/v0.10.10/prime-agent-0.10.10-win32-x64.tar.gz",
+            "hash": "a4402d818c173fe0a1607096e96304c8844c02547cbc3f71e794e34ed353beab"
         }
     },
     "bin": "prime-agent.exe",
