@@ -1,12 +1,12 @@
 {
-    "version": "0.4.15",
+    "version": "0.5.0",
     "description": "LaTeX and Typst editor with live collaboration and AI agents.",
     "homepage": "https://oleafly.com",
     "license": "AGPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Oleafly/Oleafly/releases/download/v0.4.15/Oleafly_0.4.15_x64-setup.exe#/dl.7z",
-            "hash": "dce7271f9d6d945b65f2d684b7785a086bf441f5dffa6e6bd00f7a2605d98c25",
+            "url": "https://github.com/Oleafly/Oleafly/releases/download/v0.5.0/Oleafly_0.5.0_x64-setup.exe#/dl.7z",
+            "hash": "c4344864f151200246d64f9235d31de795f634cad096fc8361bac3bd786957f4",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Recurse"
         }
     },
