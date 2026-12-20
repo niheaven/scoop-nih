@@ -11,14 +11,14 @@
             "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-5.13.2.46730741-396a5079.exe#/dl.7z",
             "hash": "b0d42262b1c6f0bdc6a87ec09c2af24e4b792c8027da1dd281064292045c110b",
             "pre_install": [
-                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
+                "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" -ExtractDir \"versions\\5.13.2\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
             ]
         }
     },
     "shortcuts": [
         [
-            "WorkBuddy.exe",
+            "WorkBuddy-app.exe",
             "WorkBuddy"
         ]
     ],
@@ -29,7 +29,11 @@
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version-$matchSha.exe#/dl.7z"
+                "url": "https://download.codebuddy.cn/workbuddy/saas/win32-x64-user/WorkBuddy-win32-x64-user-$version-$matchSha.exe#/dl.7z",
+                "pre_install": [
+                    "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" -ExtractDir \"versions\\$matchHead\" \"$dir\"",
+                    "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
+                ]
             }
         }
     }
