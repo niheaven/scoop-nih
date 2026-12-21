@@ -1,5 +1,5 @@
 {
-    "version": "0.3.1",
+    "version": "0.3.2",
     "description": "Model Context Protocol (MCP) server implementation for AI assistants.",
     "homepage": "https://github.com/harehare/mq-mcp",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-mcp/releases/download/v0.3.1/mq-mcp-x86_64-pc-windows-msvc.exe#/mq-mcp.exe",
-            "hash": "05ff2c75fd136351a83d192746ff95ff1fd66fc6151a45492c3f0dc5e99decca"
+            "url": "https://github.com/harehare/mq-mcp/releases/download/v0.3.2/mq-mcp-x86_64-pc-windows-msvc.exe#/mq-mcp.exe",
+            "hash": "2c538264164474373080f88b60f6576473279a16a5f3b39df8be895d625be4f5"
         }
     },
     "bin": "mq-mcp.exe",
