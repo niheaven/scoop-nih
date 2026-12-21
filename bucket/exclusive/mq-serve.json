@@ -1,5 +1,5 @@
 {
-    "version": "0.1.28",
+    "version": "0.1.29",
     "description": "A browser-based Markdown viewer with mq query support",
     "homepage": "https://github.com/harehare/mq-serve",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-serve/releases/download/v0.1.28/mq-serve-x86_64-pc-windows-msvc.exe#/mq-serve.exe",
-            "hash": "d76850b9d40bc7910836b23989bb8b9b9c7e5795edfca9158428f0edb18a4379"
+            "url": "https://github.com/harehare/mq-serve/releases/download/v0.1.29/mq-serve-x86_64-pc-windows-msvc.exe#/mq-serve.exe",
+            "hash": "d40ad1cb7c78d4f0823188d915cc0300982798ca092e9780fada2cdd7f865b7a"
         }
     },
     "bin": "mq-serve.exe",
