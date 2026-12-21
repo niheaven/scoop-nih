@@ -1,5 +1,5 @@
 {
-    "version": "0.1.12",
+    "version": "0.1.13",
     "description": "Language Server Protocol (LSP) implementation for mq content lint",
     "homepage": "https://github.com/harehare/mq-content-lint",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-content-lint/releases/download/v0.1.12/mq-content-lint-lsp-x86_64-pc-windows-msvc.exe#/mq-content-lint-lsp.exe",
-            "hash": "311d91ab52387560dd33b741c292071f1a2389dbd99bde19bb643939d97ed547"
+            "url": "https://github.com/harehare/mq-content-lint/releases/download/v0.1.13/mq-content-lint-lsp-x86_64-pc-windows-msvc.exe#/mq-content-lint-lsp.exe",
+            "hash": "f9ad19293d7f8df33df14fe73841f32a503054f6aaaabf5e580e83e774ccbbe0"
         }
     },
     "bin": "mq-content-lint-lsp.exe",
