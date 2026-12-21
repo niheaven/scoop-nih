@@ -1,16 +1,16 @@
 {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "description": "A persistent, Git-versioned map of your entire codebase",
     "homepage": "https://www.aoci.ai",
     "license": "FSL-1.1-MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.4/aoci_0.2.4_windows_amd64.zip",
-            "hash": "d3ef6b08e5140d6233bf2a53489bcf10eb8545b6f5af7dc4e9225ebd30cd348c"
+            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.5/aoci_0.2.5_windows_amd64.zip",
+            "hash": "bf008ed35d5d1688c686f74f940f4f502dafcc2c3952592794918ecc118f53ed"
         },
         "arm64": {
-            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.4/aoci_0.2.4_windows_arm64.zip",
-            "hash": "39dba23edf33c290daf9fb96ad65a35c4af2b393d56f0037150d7bdb314fb41f"
+            "url": "https://github.com/aoci-spec/aoci-code/releases/download/v0.2.5/aoci_0.2.5_windows_arm64.zip",
+            "hash": "29b4de4fa12ab451acca54dff1f8b5229d98c3664664f57a9f094589187b375d"
         }
     },
     "bin": "aoci.exe",
