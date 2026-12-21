@@ -1,5 +1,5 @@
 {
-    "version": "0.2.14",
+    "version": "0.2.15",
     "description": "A documentation generator for mq functions and selectors",
     "homepage": "https://github.com/harehare/mq-docs",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-docs/releases/download/v0.2.14/mq-docs-x86_64-pc-windows-msvc.exe#/mq-docs.exe",
-            "hash": "9b5650d81dbf9488550b87b493758f1d36646a494157217a9abb172815286199"
+            "url": "https://github.com/harehare/mq-docs/releases/download/v0.2.15/mq-docs-x86_64-pc-windows-msvc.exe#/mq-docs.exe",
+            "hash": "b6cfa344b4043fd5fb8c3d2b621ed8326ee1bc2f910aa2048173cdeba0da21a5"
         }
     },
     "bin": "mq-docs.exe",
