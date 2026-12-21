@@ -1,5 +1,5 @@
 {
-    "version": "0.11.1",
+    "version": "0.12.0",
     "description": "Formatter for mq query language (.mq) files",
     "homepage": "https://github.com/harehare/mq/blob/main/crates/mq-formatter",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-fmt-x86_64-pc-windows-msvc.exe#/mq-fmt.exe",
-            "hash": "46f86e5df9f5766064a7570ed3f2bd3df9f28ec9bc3e4a96785c86b9e55df71e"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-fmt-x86_64-pc-windows-msvc.exe#/mq-fmt.exe",
+            "hash": "b208eddc086d529d5ff0192a25778af40e463c97bd3e4aaa6b95d0450cd9b739"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-fmt-aarch64-pc-windows-msvc.exe#/mq-fmt.exe",
-            "hash": "547cb337b9f8d269f616d31860b8fcbb73f3009979ad0a2d9071f8682a64a084"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-fmt-aarch64-pc-windows-msvc.exe#/mq-fmt.exe",
+            "hash": "678916cac965227db3aeaf0c9c67380de66142ef17b6c9bc77f7b5f565483bdd"
         }
     },
     "bin": "mq-fmt.exe",
