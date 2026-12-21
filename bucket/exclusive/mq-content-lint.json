@@ -1,5 +1,5 @@
 {
-    "version": "0.1.12",
+    "version": "0.1.13",
     "description": "A Markdown linter that uses mq queries to enforce both built-in rules and custom project-specific content checks",
     "homepage": "https://github.com/harehare/mq-content-lint",
     "license": "MIT",
@@ -8,8 +8,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq-content-lint/releases/download/v0.1.12/mq-content-lint-x86_64-pc-windows-msvc.exe#/mq-content-lint.exe",
-            "hash": "e114da296e7e690d35be7a1289f99c6066dc0495301db3e7908bda8184f31288"
+            "url": "https://github.com/harehare/mq-content-lint/releases/download/v0.1.13/mq-content-lint-x86_64-pc-windows-msvc.exe#/mq-content-lint.exe",
+            "hash": "718c4d081b71332dd090c501ed88852a7cc40896d0c73d21bd8521fb14c1faa9"
         }
     },
     "bin": "mq-content-lint.exe",
