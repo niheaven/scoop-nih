@@ -1,5 +1,5 @@
 {
-    "version": "0.11.1",
+    "version": "0.12.0",
     "description": "Language Server Protocol (LSP) implementation for mq query files",
     "homepage": "https://github.com/harehare/mq/blob/main/crates/mq-lsp",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-x86_64-pc-windows-msvc.exe#/mq-lsp.exe",
-            "hash": "ae1948892aa05399cc93660b9c611e870177519106bd2536d0853d672025d3d1"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-lsp-x86_64-pc-windows-msvc.exe#/mq-lsp.exe",
+            "hash": "fe059ee34a57e0f349c941ee0950e95dd90097693844753cbc5bfa3865b49f50"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-lsp-aarch64-pc-windows-msvc.exe#/mq-lsp.exe",
-            "hash": "92e4e4a12bebe962def5f664bab07f6298f6948dfd1ffbbbec61e451d92762bc"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-lsp-aarch64-pc-windows-msvc.exe#/mq-lsp.exe",
+            "hash": "3dc3fa2a813f118670203a36feacb54c56d98d63a1f7616260d055b6195f5dad"
         }
     },
     "bin": "mq-lsp.exe",
