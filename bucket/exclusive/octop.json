@@ -1,17 +1,17 @@
 {
-    "version": "1.0.3b12",
+    "version": "1.0.3b13",
     "description": "A smarter, self-hosted AI assistant — multi-user, multi-agent.",
     "homepage": "https://octop.cloud",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3b12/Octop-portable-windows-amd64-1.0.3b12.zip",
-            "hash": "9f15f9d3df2c362942b73b415094d2a7fa3eb7d2e33d45ee1efcc233643a2d5c",
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3b13/Octop-portable-windows-amd64-1.0.3b13.zip",
+            "hash": "a9296658126e272edd536d4611a9a316869afe816673b6d1fc8cf4bc2c8c49b7",
             "extract_dir": "Octop-windows-amd64"
         },
         "arm64": {
-            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3b12/Octop-portable-windows-arm64-1.0.3b12.zip",
-            "hash": "15a4f3d961ad504cd225b47484f2f0162ba9f761e463c2626398de5901f82bf2",
+            "url": "https://github.com/TencentCloud/Octop/releases/download/v1.0.3b13/Octop-portable-windows-arm64-1.0.3b13.zip",
+            "hash": "dc5a2f8418685423bf1a01d759f9c5a9682254a85903a764ed579863b0ac608a",
             "extract_dir": "Octop-windows-arm64"
         }
     },
