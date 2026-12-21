@@ -1,5 +1,5 @@
 {
-    "version": "0.11.1",
+    "version": "0.12.0",
     "description": "Debugger for mq (jq-like Markdown processor)",
     "homepage": "https://mqlang.org/book/start/debugger.html",
     "license": "MIT",
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-dbg-x86_64-pc-windows-msvc.exe#/mq-dbg.exe",
-            "hash": "d6afb55ac0859168139588c57309de610b60a594698e70837309b19a83c82b98"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-dbg-x86_64-pc-windows-msvc.exe#/mq-dbg.exe",
+            "hash": "e31b1dd5d239a0a0419f590125d287eabdcd23cd1a9263eabdc4990448f2e7df"
         },
         "arm64": {
-            "url": "https://github.com/harehare/mq/releases/download/v0.11.1/mq-dbg-aarch64-pc-windows-msvc.exe#/mq-dbg.exe",
-            "hash": "af4de97d43efc0aa08da588459315eba6dbf8d1221a9cda42325ef4903656616"
+            "url": "https://github.com/harehare/mq/releases/download/v0.12.0/mq-dbg-aarch64-pc-windows-msvc.exe#/mq-dbg.exe",
+            "hash": "0b07b2e45f1035e5ea1c217f132f62992e37a393509ebb1545ff10a64f78e304"
         }
     },
     "bin": "mq-dbg.exe",
