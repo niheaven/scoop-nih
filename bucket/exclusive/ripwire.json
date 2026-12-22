@@ -1,13 +1,13 @@
 {
-    "version": "0.7.2",
+    "version": "0.7.3",
     "description": "The ripgrep of AI context: a zero-dependency C++23 CLI + MCP server for coding agents.",
     "homepage": "https://github.com/redhat-et/ripwire",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/redhat-et/ripwire/releases/download/v0.7.2/ripwire-0.7.2-windows-x64.zip",
-            "hash": "a3885550a74c033dbf630624b3c6646386b324756136566ca4e8e1b5382a084f",
-            "extract_dir": "ripwire-0.7.2-windows-x64"
+            "url": "https://github.com/redhat-et/ripwire/releases/download/v0.7.3/ripwire-0.7.3-windows-x64.zip",
+            "hash": "ad59e694a6b991db5b93f8ef26f325ae6cdf08992aa4980c0b36aa6ed3d746e9",
+            "extract_dir": "ripwire-0.7.3-windows-x64"
         }
     },
     "bin": "ripwire.exe",
