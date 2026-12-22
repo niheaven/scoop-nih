@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.5",
+    "version": "2026.12.6",
     "description": "The open-source desktop app for Claude Code, Codex, and Grok, with an iOS and Android app to control your coding agents from anywhere.",
     "homepage": "https://happy.engineering",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/slopus/happy-desktop/releases/download/v2026.12.5/Happy-2026.12.5-x64.exe#/dl.7z",
-            "hash": "sha512:68746566578ab671549eb22938e505fbfd913b7f460cb3b9fdc5178e85c40a29d2430f9eb66e2cc38aeb50724c0c468d7e2a4b0fb5c5481f0d0c03813cd1dd67",
+            "url": "https://github.com/slopus/happy-desktop/releases/download/v2026.12.6/Happy-2026.12.6-x64.exe#/dl.7z",
+            "hash": "sha512:a987bf05e3c5695698ff827c7c1f754ff3f787bf063779b45ccf99f8050bb265e9c9c9784540f8b0811817a982b21bbfaadeb6a32ca8c1ac41163c85d5ec1350",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse"
