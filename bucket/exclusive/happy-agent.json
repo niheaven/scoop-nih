@@ -1,12 +1,12 @@
 {
-    "version": "2026.12.4",
+    "version": "2026.12.5",
     "description": "Universal Agent Harness from Happy that works with any subscription",
     "homepage": "https://happy.engineering",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/slopus/happy-agent/releases/download/v2026.12.4/happy-agent-2026.12.4-win32-x64.tar.gz",
-            "hash": "5a63e4c9e0dfc9031f0e1f94711b9b1e75c78ef5a3ee4609bd257c06b9e9841f"
+            "url": "https://github.com/slopus/happy-agent/releases/download/v2026.12.5/happy-agent-2026.12.5-win32-x64.tar.gz",
+            "hash": "9dbeab8e76b95555f1dc18f73e5d934de11c1a211da6174624a8361598869394"
         }
     },
     "bin": [
