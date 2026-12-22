@@ -1,12 +1,12 @@
 {
-    "version": "1.0.4",
+    "version": "1.0.5",
     "description": "A lightweight knowledge base for people and agents",
     "homepage": "https://sag-wiki.zleap.com",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Zleap-AI/SAG-Wiki/releases/download/v1.0.4/SAG-Wiki-1.0.4-Windows-x64-setup.exe#/dl.7z",
-            "hash": "8d3699d0fc49ab78a666d84cc64f5045e6a41871e5ae338509f5a3de3f2226bb",
+            "url": "https://github.com/Zleap-AI/SAG-Wiki/releases/download/v1.0.5/SAG-Wiki-1.0.5-Windows-x64-setup.exe#/dl.7z",
+            "hash": "83d065f55756c535aec7e0e965b48aed05517b70d3e74b588f01377ed1c86efe",
             "pre_install": "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Recurse"
         }
     },
