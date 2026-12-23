@@ -1,12 +1,12 @@
 {
-    "version": "0.9.0",
+    "version": "0.10.0",
     "description": "The ultimate agentic AI control experience for developers.",
     "homepage": "https://piebald.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Piebald-AI/piebald-issues/releases/download/v0.9.0/piebald-portable-windows-x64.zip",
-            "hash": "5039130d02bccb5efdfb971eb26b2b64b3149e7c8985ad4421e2566ba6a69892"
+            "url": "https://github.com/Piebald-AI/piebald-issues/releases/download/v0.10.0/piebald-portable-windows-x64.zip",
+            "hash": "6e45f9ee7d740decb55c3d956cfcd51cd6caa77bfe77577c0a5899ba46b38b64"
         }
     },
     "bin": "piebald.exe",
