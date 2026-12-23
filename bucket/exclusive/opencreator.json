@@ -1,12 +1,12 @@
 {
-    "version": "3.3.7",
+    "version": "3.3.8",
     "description": "The open-source AI workspace & Skills for creators",
     "homepage": "https://www.open-creator.ai/en/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.7/OpenCreator-3.3.7-win-x64.exe#/dl.7z",
-            "hash": "sha512:5a3476d66ab56f2f78c2ab92a0cc420222cf90e96cc1af67a0457a5e2f01c13fb33c6f1ba3f5f276a4ee5e1a31677f4879910d49c19d6a57740305c3c5432b7e",
+            "url": "https://github.com/krillinai/OpenCreator/releases/download/v3.3.8/OpenCreator-3.3.8-win-x64.exe#/dl.7z",
+            "hash": "sha512:5ab12ab2997ddc755f43a4ec383ff9e566c8632b1296f3ce4b272b96bc2c8ccab48252072e444fd80d54cb876780950324588e80cf8fdbb3cec4af6b04eab6ec",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.zip\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\Uninst*\" -Recurse"
