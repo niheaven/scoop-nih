@@ -1,12 +1,12 @@
 {
-    "version": "0.15.506",
+    "version": "0.15.549",
     "description": "AI office suite with built-in AI agents",
     "homepage": "https://genoffice.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://cdn1.genspark.ai/user-upload-image/client/genoffice/GenOfficeSetup-v0.15.506.exe#/dl.7z",
-            "hash": "sha512:53a7832409f22bf262bf8ca88c4a8ab1f0d884aab49669e1b7b58c7d90727571306e464852e719eb7b0505127a4914d6955f8e4cc14ac3bdadfc6c2500bf44ab",
+            "url": "https://cdn1.genspark.ai/user-upload-image/client/genoffice/GenOfficeSetup-v0.15.549.exe#/dl.7z",
+            "hash": "sha512:6f5b48dcd2e6de3abffa0eb2209f92f7743dadcdc9c333153e52992548fb1e590f3ea1baaa1160dd35292fa9437165609750f906e7e2d12b64732880e6fb711f",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
