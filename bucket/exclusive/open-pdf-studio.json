@@ -1,12 +1,12 @@
 {
-    "version": "2026.52.3",
+    "version": "2026.52.5",
     "description": "Crystallize knowledge from AI conversations",
     "homepage": "https://open-aec.com/open-pdf-studio/",
     "license": "LGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.52.3/Open.PDF.Studio_2026.52.3_x64-setup.exe#/dl.7z",
-            "hash": "614e37843253ae64781e3db4b6d8be0a896f03cdf83dc19cc12ecfd4e85eb1cd"
+            "url": "https://github.com/OpenAEC-Foundation/open-pdf-studio/releases/download/v2026.52.5/Open.PDF.Studio_2026.52.5_x64-setup.exe#/dl.7z",
+            "hash": "feba87d6c48d28c5d38e47829f3c79928d0cb7408416d7b4b1d661774c2b466f"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse",
