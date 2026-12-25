@@ -1,12 +1,12 @@
 {
-    "version": "1.6.3",
+    "version": "1.6.4",
     "description": "Open desktop AI agent for Windows, macOS and Linux, written from scratch",
     "homepage": "https://github.com/ANDRETRIPOL/OpenGhost",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/ANDRETRIPOL/OpenGhost/releases/download/v1.6.3/OpenGhost-1.6.3-Setup.exe#/dl.7z",
-            "hash": "7dcef24c221099400e79747670d6c50db7356b0f8887c1a618ef177308f47093",
+            "url": "https://github.com/ANDRETRIPOL/OpenGhost/releases/download/v1.6.4/OpenGhost-1.6.4-Setup.exe#/dl.7z",
+            "hash": "464a23f6362540c13cb0430305c06bc3a3f663370b1c8aa76d605c23ddc1a7b9",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\", \"$dir\\Uninst*\" -Recurse"
