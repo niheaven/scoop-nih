@@ -1,18 +1,18 @@
 {
-    "version": "0.9.5",
+    "version": "0.9.6",
     "description": "A faithful Go implementation of Pi",
     "homepage": "https://pi-in-go.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.5/pig-0.9.5-windows-amd64.zip",
-            "hash": "2821b65359195198d230d6b9c0068c305b58d8b0bb363b211a7e5db3c6e5450c",
-            "extract_dir": "pig-0.9.5-windows-amd64"
+            "url": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.6/pig-0.9.6-windows-amd64.zip",
+            "hash": "eee2db93fad987efb8df9aa3872b787f1ade1af69ac6671665a20655964bcb2d",
+            "extract_dir": "pig-0.9.6-windows-amd64"
         },
         "arm64": {
-            "url": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.5/pig-0.9.5-windows-arm64.zip",
-            "hash": "68579d0e0725ab4948c407f2c344754979d2d7283f5baf7bc99a2e8839706b74",
-            "extract_dir": "pig-0.9.5-windows-arm64"
+            "url": "https://github.com/MichaelKinsy/PiG/releases/download/v0.9.6/pig-0.9.6-windows-arm64.zip",
+            "hash": "3ae8998f7454bcb1a98293bb4c9c04282857c67c8f5e16ff9be723e1ba7d6c7b",
+            "extract_dir": "pig-0.9.6-windows-arm64"
         }
     },
     "bin": "pig.exe",
