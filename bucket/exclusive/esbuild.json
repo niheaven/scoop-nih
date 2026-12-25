@@ -1,0 +1,43 @@
+{
+    "version": "0.28.2",
+    "description": "An extremely fast JavaScript bundler and minifier",
+    "homepage": "https://esbuild.github.io",
+    "license": "MIT",
+    "suggest": {
+        "Node.js": "nodejs-lts"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-0.28.2.tgz",
+            "hash": "sha1:b21affb804cc167c133d95f45b3a1dc1323b9a87"
+        },
+        "arm64": {
+            "url": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-0.28.2.tgz",
+            "hash": "sha1:ee5ab40fad186201b652a33f8a5eb149e9e42532"
+        }
+    },
+    "extract_dir": "package",
+    "bin": "esbuild.exe",
+    "checkver": {
+        "url": "https://registry.npmjs.org/esbuild",
+        "jsonpath": "$.dist-tags.latest"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://registry.npmjs.org/@esbuild/win32-x64/-/win32-x64-$version.tgz",
+                "hash": {
+                    "url": "https://registry.npmjs.org/@esbuild/win32-x64",
+                    "jsonpath": "$.versions['$version'].dist.shasum"
+                }
+            },
+            "arm64": {
+                "url": "https://registry.npmjs.org/@esbuild/win32-arm64/-/win32-arm64-$version.tgz",
+                "hash": {
+                    "url": "https://registry.npmjs.org/@esbuild/win32-arm64",
+                    "jsonpath": "$.versions['$version'].dist.shasum"
+                }
+            }
+        }
+    }
+}
