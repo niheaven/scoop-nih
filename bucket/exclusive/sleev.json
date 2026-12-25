@@ -1,5 +1,5 @@
 {
-    "version": "1.8.18",
+    "version": "1.8.19",
     "description": "Context-management gateway for AI coding agents",
     "homepage": "https://sleev.ai",
     "license": {
@@ -8,12 +8,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/sleeve-releases/cli/1.8.18/sleev-win32-x64.zip",
-            "hash": "f4ab754362ad4b63a328ece9191681a212a40056474abe346a4ff5d8d209dd28"
+            "url": "https://storage.googleapis.com/sleeve-releases/cli/1.8.19/sleev-win32-x64.zip",
+            "hash": "5e5dd685defc5bdb6ba27073c6cf9716aae7e1e5661a4dd458d9680cb0de8206"
         },
         "arm64": {
-            "url": "https://storage.googleapis.com/sleeve-releases/cli/1.8.18/sleev-win32-arm64.zip",
-            "hash": "058e443f652701a33025639866aa996b6daf7dd44ae3e14c2cb9c09789316b75"
+            "url": "https://storage.googleapis.com/sleeve-releases/cli/1.8.19/sleev-win32-arm64.zip",
+            "hash": "8b338eaad22979a2d111c334bc9dd3fd1a1d613be136d7e49cea1c16903e63ac"
         }
     },
     "bin": "sleev.exe",
