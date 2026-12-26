@@ -1,23 +1,27 @@
 {
-    "version": "1.52.0",
+    "version": "1.0.0",
     "description": "Agent terminal control CLI for WispTerm",
     "homepage": "https://wispterm.com",
     "license": "MIT",
+    "suggest": {
+        "WispTerm": "nih/wispterm"
+    },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xuzhougeng/wispterm/releases/download/v1.52.0/wisptermctl-v1.52.0.zip",
-            "hash": "5fb48a033da61d0687c1234ab02075e1556b682f227b40245fd4e39f9df44639",
-            "extract_dir": "wisptermctl-v1.52.0\\windows-x86_64"
+            "url": "https://github.com/xuzhougeng/wispterm/releases/download/wisptermctl-v1.0.0/wisptermctl-v1.0.0.zip",
+            "hash": "1bdbbfa2fc8a7817c9b1b86813b839c454c3a2e4c26e07f27c7616aab7b77360",
+            "extract_dir": "wisptermctl-v1.0.0\\windows-x86_64"
         }
     },
     "bin": "wisptermctl.exe",
     "checkver": {
-        "github": "https://github.com/xuzhougeng/wispterm"
+        "url": "https://github.com/xuzhougeng/wispterm/tags",
+        "regex": "tag/wisptermctl-v([\\d.]+)"
     },
     "autoupdate": {
         "architecture": {
             "64bit": {
-                "url": "https://github.com/xuzhougeng/wispterm/releases/download/v$version/wisptermctl-v$version.zip",
+                "url": "https://github.com/xuzhougeng/wispterm/releases/download/wisptermctl-v$version/wisptermctl-v$version.zip",
                 "extract_dir": "wisptermctl-v$version\\windows-x86_64"
             }
         }
