@@ -1,17 +1,17 @@
 {
-    "version": "162.0.8238.0",
+    "version": "162.0.8239.0",
     "homepage": "https://developer.chrome.google.cn/docs/chromium/headless",
     "description": "Run Chrome in an unattended environment, without any visible UI",
     "license": "BSD-3-Clause",
     "architecture": {
         "64bit": {
-            "url": "https://cdn.npmmirror.com/binaries/chrome-for-testing/162.0.8238.0/win64/chrome-headless-shell-win64.zip",
-            "hash": "ac17c58a44060552b4868df5a317a30dbbaa977fe4860a36d97f617ee35e51b3",
+            "url": "https://cdn.npmmirror.com/binaries/chrome-for-testing/162.0.8239.0/win64/chrome-headless-shell-win64.zip",
+            "hash": "6d7a7e79ef524f374db922340809c0e973a99802eeb205dd5b879fad9835be24",
             "extract_dir": "chrome-headless-shell-win64"
         },
         "32bit": {
-            "url": "https://cdn.npmmirror.com/binaries/chrome-for-testing/162.0.8238.0/win32/chrome-headless-shell-win32.zip",
-            "hash": "be130934fd51145aed8c318002bf1a3067c271629c218a581d9ca7b359a25eda",
+            "url": "https://cdn.npmmirror.com/binaries/chrome-for-testing/162.0.8239.0/win32/chrome-headless-shell-win32.zip",
+            "hash": "dc73ab0956a4420bb4194896ac70ca8170ffb00911bbe5ccd83bdc65230fcfd3",
             "extract_dir": "chrome-headless-shell-win32"
         }
     },
