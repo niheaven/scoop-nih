@@ -32,6 +32,9 @@
             "arm64": {
                 "url": "https://github.com/2hjaito/davish/releases/download/v$version/Davish-v$version-windows-arm64.zip"
             }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
         }
     }
 }
