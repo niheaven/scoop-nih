@@ -1,12 +1,12 @@
 {
-    "version": "3.2026.1129",
+    "version": "3.2026.1225",
     "description": "One app to open 350+ file formats - images, documents, code, video, audio, archives and more.",
     "homepage": "https://openfiles.pansysoft.app",
     "license": "Freeware",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/pansysoft/openfiles.desktop/releases/download/3.2026.1129/OpenFiles.Setup.3.2026.1129.exe#/dl.7z",
-            "hash": "sha512:0a9f304b14ddf4b2cec6e35eb3b3dde3d55cf0b2a8535ce33692f95a14294147e47e4facbee6bc5ce9cac1e037163bada05cebeae0fb39f3d235f8781bf2bc18",
+            "url": "https://github.com/pansysoft/openfiles.desktop/releases/download/3.2026.1225/OpenFiles.Setup.3.2026.1225.exe#/dl.7z",
+            "hash": "sha512:69700c38b505b2e0709c8f96e6795d281215e96bac6a6926cdcc307befcdce5d21aeaaa7bca79e80acfe7ba8468184615ad0ac5a674620ae0838e9a17b202339",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
