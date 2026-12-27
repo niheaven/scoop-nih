@@ -1,12 +1,12 @@
 {
-    "version": "0.64.14",
+    "version": "0.64.15",
     "description": "High-performance and efficient code-intelligence engine for AI agents and IDE",
     "homepage": "https://gortex.dev",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/zzet/gortex/releases/download/v0.64.14/gortex_windows_amd64.zip",
-            "hash": "672a1603d33d60ce7d11eba975b94721e4d81af1c3f73510a08c00d0c682c037"
+            "url": "https://github.com/zzet/gortex/releases/download/v0.64.15/gortex_windows_amd64.zip",
+            "hash": "a6b15d6075868ce5f400a5b42618a0a98eb8772ae2f8baae0fbe9f64f9669bce"
         }
     },
     "bin": "gortex.exe",
