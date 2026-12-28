@@ -1,5 +1,5 @@
 {
-    "version": "1.0.0",
+    "version": "1.1.0",
     "description": "Agent terminal control CLI for WispTerm",
     "homepage": "https://wispterm.com",
     "license": "MIT",
@@ -8,9 +8,9 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/xuzhougeng/wispterm/releases/download/wisptermctl-v1.0.0/wisptermctl-v1.0.0.zip",
-            "hash": "1bdbbfa2fc8a7817c9b1b86813b839c454c3a2e4c26e07f27c7616aab7b77360",
-            "extract_dir": "wisptermctl-v1.0.0\\windows-x86_64"
+            "url": "https://github.com/xuzhougeng/wispterm/releases/download/wisptermctl-v1.1.0/wisptermctl-v1.1.0.zip",
+            "hash": "a30892a8f71ca96a30cde98b2c925b45fe9b9a8c9ffdfd91c0404081220cc0a5",
+            "extract_dir": "wisptermctl-v1.1.0\\windows-x86_64"
         }
     },
     "bin": "wisptermctl.exe",
