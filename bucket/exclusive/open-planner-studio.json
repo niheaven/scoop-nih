@@ -1,12 +1,12 @@
 {
-    "version": "2026.52.0",
+    "version": "2026.53.0",
     "description": "Open Source Project Planner",
     "homepage": "https://open-aec.com/open-planner-studio/",
     "license": "LGPL-3.0-only",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/download/v2026.52.0/Open.Planner.Studio_2026.52.0_x64-setup.exe#/dl.7z",
-            "hash": "86ef0fdaae1abf0e1aa2aa9ca33a2d169875443588b8c70bc48f2193511ca567"
+            "url": "https://github.com/OpenAEC-Foundation/open-planner-studio/releases/download/v2026.53.0/Open.Planner.Studio_2026.53.0_x64-setup.exe#/dl.7z",
+            "hash": "8704ab62fb8df6d2e4ab1e587687774147826dc47d0c7ad27b30eea61272cee2"
         }
     },
     "post_install": "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse",
