@@ -1,0 +1,51 @@
+{
+    "version": "0.0.26",
+    "description": "A stupidly fast language for building anything",
+    "homepage": "https://blood-lang.org/",
+    "license": "MIT",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/anomalyco/blood/releases/download/v0.0.25/blood-0.0.25-windows-x86_64.zip",
+            "hash": "5a1b0c39c73243f5371d05e60f9f9880255f1d8e3b5069a86c4c77f4bf81b914"
+        }
+    },
+    "bin": [
+        "bin\\blood.exe",
+        "bin\\bdev.exe"
+    ],
+    "post_install": [
+        "Add-Type -AssemblyName System.IO.Compression.FileSystem",
+        "$zipPath = cache_path $app $version (url $Manifest $ProcessorArchitecture)",
+        "$zip = [IO.Compression.ZipFile]::OpenRead($zipPath)",
+        "try {",
+        "    $reader = [IO.BinaryReader]::new([IO.File]::OpenRead((Join-Path $dir '.blood-proof-mtimes')))",
+        "        try {",
+        "            foreach ($entry in $zip.Entries) {",
+        "                if ($entry.FullName -match '^share/blood/std-store/k2-std/[0-9a-fA-F]+/proofs/.+' -and -not $entry.FullName.EndsWith('/')) {",
+        "                    $path = Join-Path $dir $entry.FullName.Replace('/', '\\')",
+        "                    $time = [DateTime]::new($reader.ReadInt64(), [DateTimeKind]::Utc)",
+        "                    [IO.File]::SetLastWriteTimeUtc($path, $time)",
+        "                }",
+        "            }",
+        "        } finally { $reader.Dispose() }",
+        "} finally { $zip.Dispose() }",
+        "Remove-Item -LiteralPath (Join-Path $dir '.blood-proof-mtimes') -Force"
+    ],
+    "env_set": {
+        "BLOOD_CACHE_DIR": "$persist_dir\\cache"
+    },
+    "persist": "cache",
+    "checkver": {
+        "github": "anomalyco/blood"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/anomalyco/blood/releases/download/v0.0.25/blood-0.0.25-windows-x86_64.zip"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/SHA256SUMS.txt"
+        }
+    }
+}
