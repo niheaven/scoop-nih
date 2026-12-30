@@ -1,12 +1,12 @@
 {
-    "version": "1.5.4",
+    "version": "2.0.0",
     "description": "Nerve Center for Agentic Coding (CLI)",
     "homepage": "https://traycer.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/traycerai/traycer/releases/download/cli-v1.5.4/traycer-cli-windows-x64.exe#/traycer.exe",
-            "hash": "98f38ae33d78784d4567772bbf3891dd747975d14d5ca3adfa696dd6d7b88983",
+            "url": "https://github.com/traycerai/traycer/releases/download/cli-v2.0.0/traycer-cli-windows-x64.exe#/traycer.exe",
+            "hash": "8efd288dbc942a38cd641e7871a6d8f9caf88ff5a8ea3b3e91113b7455fbf575",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\`$R0\", \"$dir\\*.nsi\" -Recurse"
