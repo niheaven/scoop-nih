@@ -1,21 +1,21 @@
 {
-    "version": "2.31.0",
+    "version": "2.32.0",
     "description": "The official command-line interface for Aliyun Model Studio (DashScope) AI Platform",
     "homepage": "https://bailian.console.aliyun.com/cli",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/modelstudioai/cli/releases/download/v2.31.0/bl-2.31.0-windows-x64.zip",
-            "hash": "5d5543876c53c7b67446e3be24c89ffac4a01a0c03bcd7649946b28f8097798c"
+            "url": "https://github.com/modelstudioai/cli/releases/download/v2.32.0/bl-2.32.0-windows-x64.zip",
+            "hash": "ef46c73b7c54abf0f8363b0f1b708f3ceeab2bafd5b2b9d4f2b38fb9cf7267f3"
         }
     },
     "bin": [
         [
-            "bl-2.31.0-windows-x64.exe",
+            "bl-2.32.0-windows-x64.exe",
             "bl"
         ],
         [
-            "bl-2.31.0-windows-x64.exe",
+            "bl-2.32.0-windows-x64.exe",
             "bailian"
         ]
     ],
