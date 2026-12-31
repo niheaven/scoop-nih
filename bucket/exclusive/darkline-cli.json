@@ -1,16 +1,16 @@
 {
-    "version": "1.9.13",
+    "version": "1.9.15",
     "description": "A free, native PDF reader and editor (CLI)",
     "homepage": "https://anoma.ly/darkline/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.9.13/darkline-1.9.13-windows-x64.exe#/darkline.exe",
-            "hash": "299f262e22932102333f43faae00a1e7728ca416ccc5668a07876dcbd96efd42"
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.9.15/darkline-1.9.15-windows-x64.exe#/darkline.exe",
+            "hash": "9fc6be6fa780a29c544a95284c7c6ac7cdefbfb61312137a92fddac84e7ee9ba"
         },
         "arm64": {
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.9.13/darkline-1.9.13-windows-arm64.exe#/darkline.exe",
-            "hash": "2548f5bd693b1905dbd1cc079438b4f283e38865eced3669930f76c3c978c651"
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.9.15/darkline-1.9.15-windows-arm64.exe#/darkline.exe",
+            "hash": "9eceeaec363f1dce506753ab669924cc9be4a2f658d9de2983fe01e52e503104"
         }
     },
     "bin": "darkline.exe",
