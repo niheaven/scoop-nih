@@ -1,16 +1,16 @@
 {
-    "version": "1.20.0",
+    "version": "1.21.0",
     "description": "A lightweight SSH client with an OS-like UI",
     "homepage": "https://davish.app",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/2hjaito/davish/releases/download/v1.20.0/Davish-v1.20.0-windows-amd64.zip",
-            "hash": "237bdf10453f9fd5fddd9a7e35631ed6d6f1b8ef61a9c09ee231db75b7f564e0"
+            "url": "https://github.com/2hjaito/davish/releases/download/v1.21.0/Davish-v1.21.0-windows-amd64.zip",
+            "hash": "9429bb92a90cefd07f24f2b780bd12c0b01a005756e81f242d6d412b279e0a80"
         },
         "arm64": {
-            "url": "https://github.com/2hjaito/davish/releases/download/v1.20.0/Davish-v1.20.0-windows-arm64.zip",
-            "hash": "6568e8c252f4d73188c345366816382882f8a79eeaf7526370146e5622f7edfe"
+            "url": "https://github.com/2hjaito/davish/releases/download/v1.21.0/Davish-v1.21.0-windows-arm64.zip",
+            "hash": "e3698a503d2b8b3c9c642d2e1500b12572f4a580b726c458969251c62a184179"
         }
     },
     "bin": "Davish.exe",
