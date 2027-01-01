@@ -1,12 +1,12 @@
 {
-    "version": "0.5.8",
+    "version": "0.5.9",
     "description": "Token-Efficient AI Agent with same budget, higher intelligence density",
     "homepage": "https://opensquilla.ai",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/TokenRhythm/opensquilla/releases/download/v0.5.8/OpenSquilla-0.5.8-win-x64.exe#/dl.7z",
-            "hash": "sha512:27b74f9a0ca4c289a563617aa8bdefe1029b875024a9d6f39d07692834e5653d0879d301013d91992badc16a6fecaccb14b252a3f60e0f810a0d69b468730535",
+            "url": "https://github.com/TokenRhythm/opensquilla/releases/download/v0.5.9/OpenSquilla-0.5.9-win-x64.exe#/dl.7z",
+            "hash": "sha512:b67f3aac96a88403b2f2fec5149d63319d48526128ec13e0a338ea9dc6ef61976a7e4cea1d3e7758effd9d7cab7311a5e0f824c0272c2abf5600a726e6a54432",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\uninst*\" -Recurse"
