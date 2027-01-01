@@ -1,12 +1,12 @@
 {
-    "version": "2.0.1",
+    "version": "2.0.2",
     "description": "Nerve Center for Agentic Coding",
     "homepage": "https://traycer.ai",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.1/traycer-desktop-windows-x64.exe#/dl.7z",
-            "hash": "sha512:8feba3ebc98078d18335aa119854da750fdc2b4b223be062f35e15905d0072b9b055656cb70dfdc9ea692db4fa7cbdee7bc097ecfad6f4a03c74839949327572",
+            "url": "https://github.com/traycerai/traycer/releases/download/desktop-v2.0.2/traycer-desktop-windows-x64.exe#/dl.7z",
+            "hash": "sha512:96c1aaea4ebd1813047d749b898a70508b9255add53da6d665c20710815eaf9de59a374a5fb5c8a0ce3cfd770a52d44da8f7edabbe58240cfa4078669a6794c8",
             "pre_install": [
                 "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
                 "Remove-Item \"$dir\\`$*\", \"$dir\\*.nsi\" -Recurse"
