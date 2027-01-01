@@ -1,16 +1,16 @@
 {
-    "version": "1.10.7",
+    "version": "1.10.12",
     "description": "A free, native PDF reader and editor",
     "homepage": "https://anoma.ly/darkline/",
     "license": "Apache-2.0|MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.10.7/darkline-1.10.7-windows-x64-portable.exe#/darkline-desktop.exe",
-            "hash": "3cefecf5acc9d4decbd76fdcb10f6498f909e67970ead84a61d5850d113f74ec"
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.10.12/darkline-1.10.12-windows-x64-portable.exe#/darkline-desktop.exe",
+            "hash": "cf80f8aefeb1c5bd55469247512f801546073e6862892e98a5324c3cbe547975"
         },
         "arm64": {
-            "url": "https://github.com/anomalyco/darkline/releases/download/v1.10.7/darkline-1.10.7-windows-arm64-portable.exe#/darkline-desktop.exe",
-            "hash": "4ff38e12b5ecb0d16a05547838afef584f78df81d8faa39cc9f1a0b47eed8fb4"
+            "url": "https://github.com/anomalyco/darkline/releases/download/v1.10.12/darkline-1.10.12-windows-arm64-portable.exe#/darkline-desktop.exe",
+            "hash": "9823f84e8cae987be841b0767d9c8e3eddc2ae3824b43a4c1d01ec69e7d705fd"
         }
     },
     "post_install": "New-Item -ItemType File \"$dir\\portable\" | Out-Null",
