@@ -1,16 +1,16 @@
 {
-    "version": "3.10.0",
+    "version": "3.11.0",
     "description": "Persistent memory system for AI coding agents",
     "homepage": "https://github.com/Gentleman-Programming/engram",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_windows_amd64.zip",
-            "hash": "55e129ee745e72d4313ff2c9c648c6b26de870824bd9c950fc122fd40ed30966"
+            "url": "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_windows_amd64.zip",
+            "hash": "a38aebf1952057346aab1f8ae26aa9c0a842e9727d4e83cbac0decdcb8b66c44"
         },
         "arm64": {
-            "url": "https://github.com/Gentleman-Programming/engram/releases/download/v3.10.0/engram_3.10.0_windows_amd64.zip",
-            "hash": "55e129ee745e72d4313ff2c9c648c6b26de870824bd9c950fc122fd40ed30966"
+            "url": "https://github.com/Gentleman-Programming/engram/releases/download/v3.11.0/engram_3.11.0_windows_amd64.zip",
+            "hash": "a38aebf1952057346aab1f8ae26aa9c0a842e9727d4e83cbac0decdcb8b66c44"
         }
     },
     "bin": "engram.exe",
