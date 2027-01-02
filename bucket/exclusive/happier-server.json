@@ -1,13 +1,13 @@
 {
-    "version": "0.2.30",
+    "version": "0.2.31",
     "description": "Minimal backend for open-source end-to-end encrypted Claude Code clients.",
     "homepage": "https://happier.dev",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/happier-dev/happier/releases/download/server-v0.2.30/happier-server-v0.2.30-windows-x64.tar.gz",
-            "hash": "2d494d45464adefc1c5d4a009ff386b5af9f5eaa0a71786a6c40c4cbf1a5007b",
-            "extract_dir": "happier-server-v0.2.30-windows-x64"
+            "url": "https://github.com/happier-dev/happier/releases/download/server-v0.2.31/happier-server-v0.2.31-windows-x64.tar.gz",
+            "hash": "9b22a3bb8efe5c0655c68c947ac41f58222d15a062d3b0230225f16a5d880768",
+            "extract_dir": "happier-server-v0.2.31-windows-x64"
         }
     },
     "bin": "happier-server.exe",
